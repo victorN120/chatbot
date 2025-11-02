@@ -35,5 +35,9 @@ SQL Query:"""
 
     sql_query = response.choices[0].message.content.strip()
 
+    sql_query = sql_query.replace("```sql", "").replace("```", "").strip()
+
+    if sql_query.endswith(';'):
+        sql_query = sql_query[:-1]
 
     return sql_query
