@@ -1,4 +1,4 @@
-# Customer Chatbot - Simple Version
+# Customer Chatbot 
 
 A simple chatbot that lets us query customer data using LLms.
 
